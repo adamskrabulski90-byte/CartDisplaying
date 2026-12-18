@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "nocartinteract",
+  "version": "${version}",
+  "name": "No Cart Interact",
+  "description": "Blokuje otwieranie wagonikow i wsiadanie do nich. Przelacznik: klawisz K lub komenda /nocart.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.nocart.NoCartMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
